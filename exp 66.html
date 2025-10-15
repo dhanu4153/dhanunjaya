@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sig.css">
+    <title>Document</title>
+    <style>
+        *
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+.sign
+{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 320px;
+    min-width: 250px;
+    gap: 2rem;
+    border: 1px solid #d7dbdd;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+    background-color: white;
+}
+.sign img{
+    width: 7rem;
+    height: 3rem;
+}
+.img1
+{
+    border:none;
+    width: 100%;
+    background-color:#FFFDC4;
+    padding: 20px;
+    display: flex;
+    margin-bottom: 1.5rem;
+    justify-content:left;
+    padding-left: 30px;
+    align-items: center;
+}
+.sign input
+{
+    width: 90%;
+    height: 2rem;
+    border-radius: 5px;
+    padding-left: 10px;
+    border:#d7dbdd solid 1px;
+    color:#d7dbdd;
+}
+.sign p{
+    color: #332522;
+    font-family: 'SophosSansLight', sans-serif;
+    font-weight: 500;
+}
+button
+{
+    width: 90%;
+    padding: 0.6rem;
+    font-weight: bold;
+    border-radius: 50px;
+    color: black;
+    background-color: #44ac33;
+    border: none;
+}
+.sign a
+{
+    color: #00008B;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: bold;
+}
+    </style>
+</head>
+<body>
+    <div class="sign">
+        <div class="img1">
+        <img  src="robo.png">
+        </div>
+        <p>Sign in to access this network</p>
+        <input type="text" placeholder="Username" name="text">
+        <input type="password" placeholder="Password" name="text">
+        <button type="submit">Sign in</button>
+        <a href="#">Access the User wifi Portal</a>
+    </div>
+</body>
+</html>
